@@ -5,7 +5,7 @@ A free Streamlit web app that helps students decide **what to do next** — base
 - 🎓 **After 10th** – Science (PCM / PCB), Commerce, Arts / Humanities, Diploma (Polytechnic) or ITI / Vocational
 - 🚀 **After 12th** – 30+ courses & careers across **every stream** (Science PCM / PCB / PCMB, Commerce with & without Maths, Arts)
 
-🔗 Original live app: https://admissionpredictor-vansh.streamlit.app/
+🔗 Original live app: https://admissions-app-amitdhaygude.streamlit.app/#after-10th
 
 ---
 
